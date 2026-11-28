@@ -5,6 +5,9 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## 4.6.0
+- Dependency updates (tests): protobuf-net 3.2.56 -> 3.4.51, Microsoft.NET.Test.Sdk 17.12.0 -> 18.12.0, xunit.runner.visualstudio 2.8.2 -> 4.0.1
+
 ## 4.5.0
 - Add models for all remaining GTFS Schedule files: pathways.txt, levels.txt, attributions.txt, translations.txt, rider_categories.txt, fare_media.txt, fare_products.txt, fare_leg_rules.txt, fare_leg_join_rules.txt, fare_transfer_rules.txt, timeframes.txt, areas.txt, stop_areas.txt, networks.txt, route_networks.txt, location_groups.txt, location_group_stops.txt, booking_rules.txt and locations.geojson (GTFS-Flex)
 - Add `safe_duration_factor` and `safe_duration_offset` to `Trip` (April 2026 spec revision)
